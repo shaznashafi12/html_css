@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+    <style>
+        img
+        {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            position: relative;
+            animation-name:img;
+            animation-duration: 2s;
+        }
+        @keyframes  img{
+        0%  {background-color: red; left: 0px;top: 0px;}
+        25%  {background-color: yellow; left: 200px;top: 0px;}
+        50% {background-color: blue; left: 200px;top: 200px;}
+        75% {background-color: grey; left: 200px;top: 0px;}
+        100%  {background-color: red; left: 0px;top: 0px;}
+        }
+        img {
+      width: 100px;
+      height: 100px;
+      background: red;
+      transition: width 2s, height 2s, transform 2s;
+}
+
+img:hover {
+  width: 300px;
+  height: 300px;
+  transform: rotate(180deg);
+}
+        body{
+            margin: 0;
+            padding: 0;
+        }      
+        .main{
+            background-image: url(tabbbb.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            width: 100%;
+           }
+             .navbar{
+            text-align: right;
+            }
+            .navbar{
+            }
+            .navbar ul li{
+                display: inline;
+                margin-left: 20px;
+                margin-top:  20px;
+            }
+        /* .img{
+        border-radius: 1000px;
+        position: absolute;
+        top: 50px;  
+        right: 250px;
+       
+       } */
+       img {
+        border-radius: 400px;
+        position: absolute;
+        top: 50px;
+        right: 250px;
+        width: 100px;
+        height: 100px;
+        background: rgb(131, 131, 221);
+       transition: width 2s, height 2s, transform 2s;
+       }
+
+       img:hover {
+        width: 300px;
+        height: 300px;
+        transform: rotate(360deg);
+        }
+    
+            .container{
+            height: 100vh;
+            color: aliceblue;   
+        }
+       
+        h1{
+        margin-top: 10px;
+        font-size: 40px;
+        }
+      ul{
+        color: rgb(232, 231, 231);
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+     <div class="navbar">
+        
+        <ul>
+            <li style="color: orange;">HOME</li>
+            <li>ABOUT</li>
+            <li>SERVICES</li>
+            <li>MENU</li>
+            <li>PAGES</li>
+            <select>
+            
+            </select>
+        
+            <li>CONTACT</li>
+            <input type="button" value="BOOK A TABLE" style="background-color: orange; color: rgb(232, 234, 236);bordere-radius:5px; border: none;"> 
+        </ul>
+        </div>
+        <div class="img">
+            <img src="tab1.jpg"alt="icon">
+        </div>
+       
+        
+    <div class="container">
+    <h1 style="color: orange;"><i class="fa-solid fa-utensils"></i>Restoran</h1><br><br><br><br><br>
+    <h1>Enjoy Our <br>Delicious Meal</h1>
+    <p>"Restoran" is the word for restaurant in several languages, including Croatian, Serbian, Bosnian, and some Scandinavian languages.<br> It essentially means a place where people pay to sit and eat meals prepared and served on the premises.<br> The term "restaurant" itself originates from the French word "restaurer," meaning "to restore".<br></p>
+    <input type="button" value="BOOK A TABLE" style="background-color: orange; color: rgb(245, 246, 247);bordere-radius:5px; border: none;"> 
+        </div>
+        </div>
+  </body>
+</html>

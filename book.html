@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webhover</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .main {
+      background-image: url(lapimg.jpeg);
+      height: 100vh;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .ab {
+      display: flex;
+      height: 70px;
+      width: 100%;
+      background-color: rgb(37, 37, 37);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0 20px;
+      font-size: small;
+      font-weight: 500;
+      text-transform: capitalize;
+      white-space: nowrap;
+      color: white;
+    }
+
+    .nav ul li {
+      position: relative;
+      padding: 20px 25px;
+      cursor: pointer;
+    }
+
+    .nav ul li i {
+      margin-right: 8px;
+    }
+
+    /* First-level dropdown */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      background-color: #6f736f;
+      min-width: 200px;
+      z-index: 1;
+      border-radius: 3px;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .dropdown-content div .dropdown-content p {
+      padding: 12px 16px;
+      color: white;
+      border-bottom: 1px solid #484b48;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .dropdown-content div:hover,
+    .dropdown-content p:hover {
+      background-color: #3b3d3b;
+    }
+
+    /* Second-level dropdown */
+    .dropdown2 {
+      position: relative;
+    }
+
+    .dropdown-content2 {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 100%;
+      background-color: #6f736f;
+      min-width: 200px;
+      z-index: 2;
+      border-radius: 3px;
+    }
+
+    .dropdown2:hover .dropdown-content2 {
+      display: block;
+    }
+
+    .dropdown-content2 p {
+      margin: 0;
+      padding: 12px 16px;
+      color: white;
+      border-bottom: 1px solid #454a45;
+      cursor: pointer;
+    }
+
+    .dropdown-content2 p:hover {
+      background-color: #303030;
+    }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="ab">
+      <div class="nav">
+        <ul>
+          <li><i class="fa-solid fa-house"></i>Home</li>
+          <li><i class="fa-solid fa-user"></i>About Us</li>
+          <li class="dropdown"><i class="fa-solid fa-file"></i>Services
+            <div class="dropdown-content">
+              <p>Web Designing</p>
+              <p>Marketing</p>
+              <div class="dropdown2">
+                <div>Mobile App ▸</div>
+                <div class="dropdown-content2">
+                  <p>Android App</p>
+                  <p>iOS App</p>
+                  <p>Ionic App</p>
+                  <p>Flutter App</p>
+                  <p style="color: rgb(170, 255, 170);">Unity App</p>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><i class="fa-solid fa-user-group"></i>Clients</li>
+          <li><i class="fa-solid fa-hand-peace"></i>Investors</li>
+          <li><i class="fa-solid fa-indian-rupee-sign"></i>Pricing</li>
+          <li><i class="fa-solid fa-clipboard"></i>Training</li>
+          <li><i class="fa-solid fa-phone"></i>Contact</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
